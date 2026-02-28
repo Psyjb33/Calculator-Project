@@ -32,5 +32,5 @@ The calculator allows users to input numbers using clickable buttons. Once an op
 
 ## Application Review
 Below is a screenshot demonstrating the calculator interface and its operation.
-![alt text](image.png)
+![alt text](Calculator-UI.png)
 
